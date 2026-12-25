@@ -13,7 +13,7 @@ I focus on building scalable, reliable, and automated infrastructure using moder
 
 - 🛠️ Build and manage infrastructure on **AWS** using **Terraform** for repeatable, secure provisioning  
 - ☁️ Operate services on **Kubernetes**, delivering secure and efficient internal deployments  
-- 🚀 Design high-performance **CI/CD pipelines** using **Jenkins**, and **Jules**, reducing delivery friction  
+- 🚀 Design high-performance **CI/CD pipelines** using **Jenkins**, reducing delivery friction  
 - 📃️ Manage codebases and collaboration with **GitHub**, ensuring streamlined source control and peer workflows  
 - 🤖 Automate infrastructure and operational tasks using **Linux**, **Shell scripting**, improving consistency and speed  
 - 🧪 Enforce quality with **SonarQube**.  
