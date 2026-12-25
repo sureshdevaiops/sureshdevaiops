@@ -41,3 +41,11 @@ I focus on building scalable, reliable, and automated infrastructure using moder
 | GitOps | ArgoCD |
 | Programming | Python, Bash, YAML |
 | Code Quality | SonarQube |
+
+## 📊 GitHub Stats
+
+![](https://github-readme-stats.shion.dev/api?username=sureshdevaiops&theme=cobalt2&hide_border=true&include_all_commits=true&count_private=true)
+![](https://streak-stats.demolab.com/?user=sureshdevaiops&theme=cobalt2&hide_border=true)
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=sureshdevaiops&theme=cobalt2&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+
+---
