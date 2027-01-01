@@ -1,4 +1,4 @@
-![banner](banner_suresh_final.png)
+![banner](./banner_suresh_final.png)
 
 # 👋 Hi, I'm Suresh Reddy Kontham
 
